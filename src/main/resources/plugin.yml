@@ -1,1 +1,19 @@
-e
+name: ClockTicks
+version: 1.0.0
+main: com.clockticks.ClockTicksPlugin
+api-version: '26.3'
+description: IST-only (Mumbai) clocktower command scheduler for Paper 26.3
+author: ClockTicks
+
+commands:
+  clockerticks:
+    description: Manage IST clocktower timers
+    usage: /clockerticks <add|list|delete>
+    aliases: [clockticks]
+    permission: clockticks.admin
+    permission-message: "You do not have permission to use ClockTicks."
+
+permissions:
+  clockticks.admin:
+    description: Allows creating, listing, and deleting ClockTicks timers
+    default: op
